@@ -1,6 +1,6 @@
-# Claude clipping skill for Twitch streams
+# AI auto clipper for Twitch streams (Claude skill)
 
-Give Claude a stream recording. It picks the best moment and cuts a vertical clip for TikTok, YouTube Shorts and Reels, with the face cam on top, captions and a title. Free, MIT, runs on your own computer.
+An open source AI clipper that runs on your own computer. Give Claude a stream recording. It picks the best moment and cuts a vertical clip for TikTok, YouTube Shorts and Reels, with the face cam on top, captions and a title. Free, MIT, no watermark. Works with GTA, Just Chatting or any other recording.
 
 ![A stream recording on the left, the finished vertical clip on the right](demo.gif)
 
