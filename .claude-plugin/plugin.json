@@ -1,0 +1,11 @@
+{
+  "name": "clip-twitch-streams",
+  "version": "1.0.0",
+  "description": "Finds the best moments of a Twitch stream and cuts them into vertical clips with the face cam on top, captions and a title.",
+  "author": { "name": "Clipsie", "url": "https://clipsie.app" },
+  "homepage": "https://clipsie.app/tools/claude-clipping-skill",
+  "repository": "https://github.com/clipsie-app/claude-clipping-skill",
+  "license": "MIT",
+  "keywords": ["twitch", "clipping", "stream", "vod", "tiktok", "shorts", "captions"],
+  "mcpServers": { "clipsie": { "type": "http", "url": "https://clipsie.app/mcp" } }
+}

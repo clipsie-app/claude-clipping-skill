@@ -1,0 +1,6 @@
+{
+  "name": "clipsie",
+  "description": "Clipping tools for Twitch streamers and clippers, by Clipsie.",
+  "owner": { "name": "Clipsie", "url": "https://clipsie.app" },
+  "plugins": [{ "name": "clip-twitch-streams", "source": "./", "description": "Finds the best moments of a Twitch stream and cuts them into vertical clips with the face cam on top, captions and a title." }]
+}
